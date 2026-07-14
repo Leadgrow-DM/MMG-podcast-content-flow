@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Dean Mitchell — Content Engine</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 32px;
+      color: #1a1a1a;
+      background: #fff;
+    }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+    .subtitle { color: #666; font-size: 14px; margin-bottom: 48px; }
+    h2 {
+      font-size: 18px; font-weight: 700;
+      margin-top: 56px; margin-bottom: 6px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #2980b9;
+      color: #2471a3;
+    }
+    h2.green { border-color: #27ae60; color: #1e8449; }
+    .diagram-wrap {
+      background: #fafafa;
+      border: 1px solid #e8e8e8;
+      border-radius: 8px;
+      padding: 32px 16px;
+      margin: 16px 0 32px;
+      overflow-x: auto;
+      text-align: center;
+    }
+    h3 { font-size: 15px; font-weight: 700; margin: 48px 0 12px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+    th {
+      background: #f0f0f0;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 600;
+    }
+    td { padding: 9px 12px; border-bottom: 1px solid #eee; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    .owner-angela { color: #2471a3; font-weight: 600; }
+    .owner-leslie { color: #1e8449; font-weight: 600; }
+    .owner-dean   { color: #7d3c98; font-weight: 600; }
+    .owner-cynthia { color: #b7950b; font-weight: 600; }
+    .legend {
+      display: flex; gap: 24px; flex-wrap: wrap;
+      margin: 0 0 32px;
+      font-size: 13px;
+    }
+    .legend-item { display: flex; align-items: center; gap: 8px; }
+    .dot {
+      width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0;
+    }
+    .section-note {
+      background: #f0f7ff;
+      border-left: 4px solid #2980b9;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: #1a4a6e;
+      margin-bottom: 24px;
+      border-radius: 0 4px 4px 0;
+    }
+    .section-note.green {
+      background: #f0faf4;
+      border-color: #27ae60;
+      color: #1a4a2e;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; font-size: 14px; }
+    .footer {
+      margin-top: 64px;
+      font-size: 12px;
+      color: #999;
+      border-top: 1px solid #eee;
+      padding-top: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Dr. Dean Mitchell — Content Engine</h1>
+  <p class="subtitle">End-to-End Process · Prepared July 2026</p>
+
+  <div class="legend">
+    <div class="legend-item"><div class="dot" style="background:#7d3c98"></div> Dean</div>
+    <div class="legend-item"><div class="dot" style="background:#2471a3"></div> Angela (Production)</div>
+    <div class="legend-item"><div class="dot" style="background:#1e8449"></div> Leslie (Distribution + Content)</div>
+    <div class="legend-item"><div class="dot" style="background:#b7950b"></div> Cynthia / LeadGrow (Strategy)</div>
+  </div>
+
+  <!-- STREAM 1: PODCAST ENGINE -->
+  <h2>Stream 1 — Weekly Podcast Engine</h2>
+  <div class="section-note">
+    Runs every week once Dean records. Angela owns everything through delivery. Leslie owns everything after the folder lands.
+  </div>
+  <div class="diagram-wrap">
+    <div class="mermaid">
+flowchart TD
+    A([Dean Records\nFull Episode + Tip of the Week])
+
+    B[ANGELA — Edits\naudio · video · ~6 clips · Tip of the Week]
+    C[ANGELA — Packages certified folder\naudio · video · clips · Tip · T&D doc · transcript · guest assets]
+    TITLE[DEAN picks title by Friday EOD\nANGELA forwards pick to group immediately]
+    AUDIO[ANGELA — Tuesday\nPublishes audio to podcast platforms]
+    UK[ANGELA — UKHR Dropbox handoff\nfor approved episodes]
+    TIP[LESLIE — FRIDAY\nPosts Tip of the Week\nYouTube · Facebook · Instagram · LinkedIn]
+    ARCH[LESLIE — FRIDAY\nArchives all files to Dean-owned Master Drive]
+    PREP[LESLIE — MONDAY\nPreps full episode for YouTube\ndescription · chapters · end screens · playlist · thumbnail]
+    PUB[LESLIE — TUESDAY\nPublishes full episode to YouTube\nSends link to Angela for guest · Updates podcast page]
+    CLIPS[LESLIE — WED-THU\nPosts ~6 clips via Sendible\nFacebook · Instagram · LinkedIn]
+
+    A --> B
+    B --> C
+    C --> TITLE
+    TITLE --> AUDIO
+    C --> UK
+    C --> TIP
+    C --> ARCH
+    TITLE --> PREP
+    PREP --> PUB
+    PUB --> CLIPS
+
+    style A fill:#7d3c98,color:#fff
+    style B fill:#2471a3,color:#fff
+    style C fill:#2471a3,color:#fff
+    style TITLE fill:#7d3c98,color:#fff
+    style AUDIO fill:#2471a3,color:#fff
+    style UK fill:#2471a3,color:#fff
+    style TIP fill:#1e8449,color:#fff
+    style ARCH fill:#1e8449,color:#fff
+    style PREP fill:#1e8449,color:#fff
+    style PUB fill:#1e8449,color:#fff
+    style CLIPS fill:#1e8449,color:#fff
+    </div>
+  </div>
+
+  <!-- STREAM 2: AEO BLOG ENGINE -->
+  <h2 class="green">Stream 2 — AEO Blog Engine</h2>
+  <div class="section-note green">
+    Separate from the podcast. Source material is Dean's clinical voice only — not podcast guest transcripts. One post per week, one condition at a time, in priority order.
+  </div>
+  <div class="diagram-wrap">
+    <div class="mermaid">
+flowchart TD
+    A([DEAN — Clinical Interview Session\n30-60 min per condition])
+
+    B[Transcript produced]
+    C[LESLIE — Writes 1 condition blog post per week\nDirect from Dean's transcript\nNot from podcast guest transcripts]
+    D[Published to blog at condition-specific URL]
+    P1[Priority 1 — MCAS\nMast Cell Activation Syndrome]
+    P2[Priority 2 — Candida\nMicrobiome Dysfunction]
+    P3[Priority 3 — CIRS\nToxic Mold Illness]
+    P4[Priority 4 — Food Allergies incl. XOLAIR]
+    P5[Priority 5 — Pet and Environmental Allergies]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> P1
+    P1 --> P2
+    P2 --> P3
+    P3 --> P4
+    P4 --> P5
+
+    style A fill:#7d3c98,color:#fff
+    style B fill:#555,color:#fff
+    style C fill:#1e8449,color:#fff
+    style D fill:#1e8449,color:#fff
+    style P1 fill:#1a5276,color:#fff
+    style P2 fill:#1a5276,color:#fff
+    style P3 fill:#1a5276,color:#fff
+    style P4 fill:#1a5276,color:#fff
+    style P5 fill:#1a5276,color:#fff
+    </div>
+  </div>
+
+  <!-- WEEKLY RHYTHM TABLE -->
+  <h3>Weekly Rhythm at a Glance</h3>
+  <table>
+    <tr>
+      <th>Day</th>
+      <th>Owner</th>
+      <th>Action</th>
+      <th>Stream</th>
+    </tr>
+    <tr>
+      <td><strong>Friday</strong></td>
+      <td class="owner-angela">Angela</td>
+      <td>Delivers episode folder — certified complete (as soon as ready, Friday at latest)</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Friday EOD</strong></td>
+      <td class="owner-dean">Dean</td>
+      <td>Picks episode title — Angela forwards to group immediately</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Friday</strong></td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Posts Tip of the Week — YouTube · Facebook · Instagram · LinkedIn</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Friday</strong></td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Archives all episode files to Dean/MMG Master Archive Drive</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Monday</strong></td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Preps full episode for YouTube — description · chapters · end screens · playlist · thumbnail</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Tuesday</strong></td>
+      <td class="owner-angela">Angela</td>
+      <td>Publishes audio to podcast platforms</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Tuesday</strong></td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Publishes full episode to YouTube · sends link to Angela for guest · updates /podcast page</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Wed–Thu</strong></td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Posts ~6 clips via Sendible — Facebook · Instagram · LinkedIn</td>
+      <td>Podcast</td>
+    </tr>
+    <tr>
+      <td><strong>Weekly</strong></td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Writes and publishes 1 condition blog post from Dean's clinical transcript</td>
+      <td>Blog/AEO</td>
+    </tr>
+  </table>
+
+  <!-- ONE-TIME SETUP -->
+  <h3>One-Time Setup Items (In Progress)</h3>
+  <table>
+    <tr><th>Item</th><th>Owner</th><th>Status</th></tr>
+    <tr>
+      <td>Build /podcast page in LocalIQ — show description, streaming links, episode archive</td>
+      <td class="owner-leslie">Leslie</td>
+      <td>Due July 18</td>
+    </tr>
+    <tr>
+      <td>Create Dean/MMG-owned Master Archive Drive folder</td>
+      <td class="owner-cynthia">Cynthia</td>
+      <td>This week</td>
+    </tr>
+    <tr>
+      <td>Add YouTube episode + Tip of the Week as standing recurring tracker items</td>
+      <td class="owner-cynthia">Cynthia</td>
+      <td>This week</td>
+    </tr>
+    <tr>
+      <td>Resolve iHeart ad category question with Dean + Amy</td>
+      <td class="owner-dean">Dean + Cynthia</td>
+      <td>This week</td>
+    </tr>
+    <tr>
+      <td>Resolve About page Search Console schema error</td>
+      <td>Ernest</td>
+      <td>This week</td>
+    </tr>
+    <tr>
+      <td>Schedule MCAS clinical interview — Session 1 with Dean</td>
+      <td class="owner-cynthia">Cynthia</td>
+      <td>This week</td>
+    </tr>
+  </table>
+
+  <!-- WHAT EACH STREAM DOES -->
+  <h3>Why Two Streams — Not One</h3>
+  <table>
+    <tr><th></th><th>Podcast Engine</th><th>AEO Blog Engine</th></tr>
+    <tr>
+      <td><strong>Purpose</strong></td>
+      <td>Audience growth · relationship building · weekly content rhythm</td>
+      <td>Search authority · AI citation · patient acquisition</td>
+    </tr>
+    <tr>
+      <td><strong>Source</strong></td>
+      <td>Guest interviews — broad topics, many doctors</td>
+      <td>Dean's clinical voice only — his specific conditions</td>
+    </tr>
+    <tr>
+      <td><strong>Lives on</strong></td>
+      <td>/podcast page · YouTube · Spotify · Apple · socials</td>
+      <td>/blog/ at condition-specific URLs</td>
+    </tr>
+    <tr>
+      <td><strong>Why separate</strong></td>
+      <td colspan="2">Using podcast guest transcripts as AEO source material dilutes Dean's authority signal. AEO requires depth from one expert voice on specific conditions — not breadth across many guests and topics.</td>
+    </tr>
+  </table>
+
+  <div class="footer">Mitchell Medical Group · Prepared by LeadGrow Digital Media · July 2026</div>
+
+  <script>
+    mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { curve: 'basis' } });
+  </script>
+</body>
+</html>
